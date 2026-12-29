@@ -1,203 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<title>لجين السلطان | السيرة المهنية</title>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="styles.css" rel="stylesheet">
+<meta name="description" content="لجين السلطان — مطوّرة برمجيات مهتمة بالأنظمة الخلفية والتطوير المتكامل والذكاء الاصطناعي.">
+<meta name="theme-color" content="#172c4b">
+<title>لجين السلطان | مطوّرة برمجيات</title>
+<link rel="stylesheet" href="styles.css?v=7">
+<script src="script.js?v=3" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+<header class="top"><div class="nav-inner">
 
-<header class="top">
+<nav aria-label="التنقل الرئيسي"><a href="#about">نبذة</a><a href="#projects">المشاريع</a><a href="#skills">المهارات</a><a href="#experience">الخبرات</a><a href="#education">التعليم</a><a href="#contact">التواصل</a></nav>
+<div class="nav-actions"><label class="theme-switch"><input type="checkbox" id="themeToggle" aria-label="الوضع الداكن"><span class="theme-light" aria-hidden="true">داكن</span><span class="theme-dark" aria-hidden="true">فاتح</span></label><a href="index.html" lang="en">English</a></div>
+</div></header>
+<main id="main" class="page">
+<section class="hero">
+            <h1>لجين السلطان</h1>
+            <p class="role">مطوّرة برمجيات</p>
+            <p class="location">الرياض، المملكة العربية السعودية</p>
+        </section>
+<section id="about" class="section">
+        <h2>نبذة عني</h2>
+        <div class="prose">
+            <p>مطوّرة برمجيات متكاملة، لدي خبرة تطبيقية في تطوير الواجهات الأمامية والأنظمة الخلفية وتصميم قواعد البيانات وتكامل الذكاء الاصطناعي، وأركز على بناء حلول برمجية موثوقة وقابلة للصيانة تلبي احتياجات المستخدم.</p>
+        </div>
+    </section>
+<section id="projects" class="section"><h2>المشاريع</h2><div class="project-grid"><article class="project">
+    <header class="project-heading"><p class="project-meta">مشروع جماعي · 2026</p><h3>HBntory — نظام إدارة مخزون ذكي</h3></header>
+    <div class="project-content"><div class="project-row"><h4>نبذة عن المشروع</h4><div>نظام إدارة مخزون يربط مخزون الفروع بمساعد ذكي للاستعلام عن توفر المنتجات.</div></div><div class="project-row">
+            <h4>مساهمتي</h4>
+            <ul class="detail-list">
+                <li>
+                    تصميم وتنفيذ المصادقة والتحكم بالصلاحيات،
+                    باستخدام الجلسات والتحكم بالوصول حسب الأدوار.
+                </li>
+                <li>
+                    تطبيق تجزئة كلمات المرور باستخدام Argon2id.
+                </li>
+                <li>
+                    تطوير الوكيل الذكي وربط النموذج اللغوي المحلي
+                    باستخدام Ollama.
+                </li>
+                <li>
+                    تنفيذ تكامل بروتوكول MCP للوصول إلى بيانات
+                    المنتجات والمخزون.
+                </li>
+            </ul>
+        </div><div class="project-row"><h4>التقنيات المستخدمة</h4><div><ul class="tags"><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>Alembic</li><li>Ollama</li><li>MCP</li></ul></div></div><div class="project-row"><h4>الوظائف الرئيسية</h4><div><ul class="detail-list"><li>إدارة مخزون الفروع والتحكم في الوصول حسب الدور.</li><li>استعلامات المنتجات والتوفر عبر مساعد ذكي.</li><li>ربط واجهة المنتجات الخارجية وواجهة المخزون الداخلية.</li></ul></div></div><div class="project-row"><h4>المعمارية والقرارات التقنية</h4><div>فصل النظام الإداري عن خدمة الاستعلام الذكية عبر خادم MCP. تبقى معلومات المنتجات في واجهتها المصدرية بينما يُدار مخزون الفروع داخليًا لتجنب تكرار البيانات.</div></div><div class="project-row"><h4>النتيجة</h4><div>جرى التحقق من تشغيل Ollama محليًا واكتشاف أدوات MCP أثناء أعمال التكامل، وعرض الفريق النموذج المتكامل لإدارة المخزون.</div></div></div>
+    <div class="project-source"><h4>الكود المصدري</h4><div class="project-links"><a class="button source-button" href="https://github.com/renadfb88/HBntory" target="_blank" rel="noopener noreferrer">مستودع الفريق</a></div></div>
+    </article><article class="project">
+    <header class="project-heading"><p class="project-meta">مشروع فردي · 2025</p><h3>يسر — مساعد الخدمات الحكومية</h3></header>
+    <div class="project-content"><div class="project-row"><h4>نبذة عن المشروع</h4><div>نموذج أولي متكامل يجمع محاكاة طلبات الخدمات الحكومية والمواعيد والمدفوعات في واجهة إرشادية واحدة.</div></div><div class="project-row"><h4>مساهمتي</h4><div>صممت وطورت الواجهات البرمجية الخلفية ونماذج البيانات العلائقية والمصادقة ومسارات الاستخدام في React ضمن المشروع الفردي.</div></div><div class="project-row"><h4>التقنيات المستخدمة</h4><div><ul class="tags"><li>Python</li><li>Django REST Framework</li><li>React</li><li>PostgreSQL</li><li>JWT</li><li>Docker</li></ul></div></div><div class="project-row"><h4>الوظائف الرئيسية</h4><div><ul class="detail-list"><li>استكشاف الخدمات وتقديم الطلبات ومتابعتها.</li><li>إدارة المواعيد ومحاكاة المدفوعات.</li><li>تسجيل المستخدمين وتسجيل الدخول وإدارة الحسابات.</li></ul></div></div><div class="project-row"><h4>المعمارية والقرارات التقنية</h4><div>فصل واجهة React عن Django REST API. تنظم PostgreSQL بيانات الجهات والخدمات وطلبات المستخدمين، وتدعم JWT المصادقة بين الواجهة والخلفية. المشروع نموذج تجريبي وليس خدمة حكومية رسمية.</div></div><div class="project-row"><h4>النتيجة</h4><div>اختير للعرض في ملتقى همة للكفاءات الرقمية 2025 بصفته مشروعًا ختاميًا للأكاديمية السعودية الرقمية.</div></div></div>
+    <div class="project-source"><h4>الكود المصدري</h4><div class="project-links"><a class="button source-button" href="https://github.com/lujainabdulmohsen/backend-capstone" target="_blank" rel="noopener noreferrer">مستودع الخلفية</a><a class="button source-button" href="https://github.com/lujainabdulmohsen/frontend-capstone" target="_blank" rel="noopener noreferrer">مستودع الواجهة</a></div></div>
+    </article></div></section>
+<section id="skills" class="section">
+        <h2>المهارات التقنية</h2>
+        <div class="skill-grid">
+            <article class="skill"><h3>اللغات</h3><div class="skill-group"><h4>البرمجة</h4><ul class="tags"><li>Python</li><li>C</li><li>JavaScript</li></ul></div><div class="skill-group"><h4>لغة الاستعلام</h4><ul class="tags"><li>SQL</li></ul></div><div class="skill-group"><h4>برمجة الصدفة</h4><ul class="tags"><li>Bash</li></ul></div></article><article class="skill"><h3>تطوير الواجهات الأمامية</h3><div class="skill-group"><h4>تقنيات الويب</h4><ul class="tags"><li>HTML</li><li>CSS</li></ul></div><div class="skill-group"><h4>المكتبات</h4><ul class="tags"><li>React</li></ul></div><div class="skill-group"><h4>أدوات البناء</h4><ul class="tags"><li>Vite</li></ul></div></article><article class="skill"><h3>تطوير الأنظمة الخلفية</h3><div class="skill-group"><h4>أطر العمل</h4><ul class="tags"><li>Django</li><li>Django REST Framework</li><li>Flask</li></ul></div><div class="skill-group"><h4>معمارية الواجهات والبروتوكولات</h4><ul class="tags"><li>REST</li><li>HTTP</li><li>WebSocket</li></ul></div><div class="skill-group"><h4>البرمجة غير المتزامنة</h4><ul class="tags"><li>asyncio</li><li>ASGI</li></ul></div></article><article class="skill"><h3>قواعد البيانات وتخزين البيانات</h3><div class="skill-group"><h4>أنظمة قواعد البيانات</h4><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li></ul></div><div class="skill-group"><h4>ربط الكائنات بقواعد البيانات</h4><ul class="tags"><li>Django ORM</li><li>SQLAlchemy</li></ul></div><div class="skill-group"><h4>مكتبات الاتصال</h4><ul class="tags"><li>PyMongo</li></ul></div><div class="skill-group"><h4>ترحيل المخططات</h4><ul class="tags"><li>Alembic</li></ul></div></article><article class="skill"><h3>الأمان والمصادقة</h3><div class="skill-group"><h4>المصادقة والرموز</h4><ul class="tags"><li>JWT</li><li>Session Authentication</li></ul></div><div class="skill-group"><h4>التحكم بالوصول</h4><ul class="tags"><li>RBAC</li></ul></div><div class="skill-group"><h4>تجزئة كلمات المرور</h4><ul class="tags"><li>Argon2id</li></ul></div></article><article class="skill"><h3>تكامل الذكاء الاصطناعي</h3><div class="skill-group"><h4>البروتوكولات والأدوات</h4><ul class="tags"><li>MCP</li><li>Ollama</li></ul></div><div class="skill-group"><h4>المفاهيم</h4><ul class="tags"><li>LLM Integration</li><li>AI Agents</li></ul></div></article><article class="skill"><h3>علوم الحاسب وهندسة البرمجيات</h3><div class="skill-group"><h4>الأساسيات</h4><ul class="tags"><li>Data Structures</li><li>Algorithms</li><li>OOP</li></ul></div><div class="skill-group"><h4>برمجة الأنظمة</h4><ul class="tags"><li>Pointers</li><li>Memory Management</li><li>Process Management</li></ul></div><div class="skill-group"><h4>التصميم والمعمارية</h4><ul class="tags"><li>MVC</li><li>API Design</li><li>Data Modeling</li><li>Modular Architecture</li></ul></div></article><article class="skill"><h3>أدوات وممارسات التطوير</h3><div class="skill-group"><h4>الأدوات وبيئة العمل</h4><ul class="tags"><li>Git</li><li>GitHub</li><li>Linux</li><li>Docker</li><li>CLI</li></ul></div><div class="skill-group"><h4>الممارسات</h4><ul class="tags"><li>Agile</li><li>Debugging</li><li>Testing</li><li>Technical Documentation</li><li>Team Collaboration</li><li>Workflow Automation</li></ul></div></article><article class="skill"><h3>تحليل البيانات وذكاء الأعمال</h3><div class="skill-group"><h4>الأدوات والمهارات</h4><ul class="tags"><li>Power BI</li><li>Excel</li><li>Data Analysis</li></ul></div></article>
+        </div>
+        <p class="exposure">
+            <strong>معرفة إضافية:</strong>
+            <span dir="ltr">Swift · Node.js · Express.js</span>
+        </p>
+    </section>
+<section id="experience" class="section">
+            <h2>الخبرة المهنية</h2>
+            <article class="timeline-item">
+                <h3>Confidential Government</h3>
+                <p class="meta">متدربة · 2026 · الرياض</p>
+                <p>
+                    ساهمت في تطوير الأنظمة، ودعم اتخاذ القرارات،
+                    وتحليل الأعمال، وتحسين الإجراءات، ومبادرات
+                    التحول الرقمي، إلى جانب تحليل البيانات وإعداد التقارير.
+                </p>
+            </article>
+        </section>
+<section id="education" class="section"><h2>التعليم والتدريب</h2><div class="timeline"><article class="timeline-item">
+            <h3>أكاديمية طويق × Holberton School</h3>
 
-<nav class="nav">
-<a href="#about">نبذة</a>
-<a href="#skills">المهارات</a>
-<a href="#projects">المشاريع</a>
-<a href="#contact">التواصل</a>
-</nav>
+            <p class="meta">
+                برنامج تطوير البرمجيات · 2026 – حتى الآن
+            </p>
 
-<div class="brand">
-<h1>لجين السلطان</h1>
-<p>مطوّرة برمجيات</p>
-</div>
+            <p>
+                برنامج تدريبي شامل قائم على المشاريع في علوم الحاسب
+                وهندسة البرمجيات، يجمع بين الأسس النظرية والتطبيق
+                العملي في تطوير البرمجيات وتصميم الأنظمة وتكاملها.
+            </p>
 
-<div class="top-right">
-<button id="themeToggle" class="theme-toggle small-btn">وضع داكن</button>
-<a href="index.html" class="theme-toggle small-btn">English</a>
-</div>
+            <h4>مجالات الدراسة الرئيسية</h4>
 
-</header>
-
-<main class="page">
-
-<section class="hero reveal">
-<p class="hero-tag">مطوّرة برمجيات شاملة</p>
-
-<p class="hero-text">
-مطوّرة برمجيات أركّز على بناء منصّات وخدمات رقمية عملية، بهيكل واضح للأنظمة الخلفية، وتنظيم لتدفّق البيانات، وتجربة استخدام بسيطة تسهّل على المستخدم التعامل مع المهام المعقّدة.
-</p>
-
-<div class="hero-actions">
-<a href="resume.pdf" target="_blank" class="btn">السيرة الذاتية</a>
-<a href="https://github.com/lujainabdulmohsen" target="_blank" class="btn">حساب جيت هب</a>
-<a href="https://www.linkedin.com/in/lujainalsultan/" target="_blank" class="btn">حساب لينكدإن</a>
-</div>
+            <ul class="detail-list">
+                <li>علوم الحاسب والخوارزميات</li>
+                <li>برمجة الأنظمة</li>
+                <li>تصميم ومعمارية البرمجيات</li>
+                <li>التطوير المتكامل</li>
+                <li>نمذجة البيانات وتخزينها</li>
+                <li>تكامل الأنظمة والذكاء الاصطناعي</li>
+                <li>ممارسات هندسة البرمجيات</li>
+            </ul>
+        </article><article class="timeline-item"><h3>الأكاديمية السعودية الرقمية · General Assembly</h3><p class="meta">تطوير البرمجيات المتكامل · 2025</p><p>برنامج مكثف لمدة 12 أسبوعًا وأكثر من 500 ساعة شمل Python وDjango وReact وREST APIs والعمل بمنهجية Agile.</p></article><article class="timeline-item"><h3>جامعة الجوف</h3><p class="meta">بكالوريوس علوم المختبرات الطبية · 2023</p></article></div>
 </section>
+<section id="achievements" class="section"><h2>الإنجازات</h2><ul class="achievement-list"><li>أعلى درجة إجمالية في دفعة الأكاديمية السعودية الرقمية.</li><li>تكريم Champion of the Week.</li><li>اختيار مشروع يسر للعرض في ملتقى همة للكفاءات الرقمية 2025.</li></ul></section>
+<section id="contact" class="section contact">
+        <h2>التواصل</h2>
 
-<section id="about" class="section reveal">
-<h3>نبذة عني</h3>
-<p>
- مطوّرة برمجيات أتمتّع بعقلية تحليلية واهتمام كبير بالتفاصيل. أحرص على فهم طريقة عمل الأنظمة من الداخل، ثم تحويل هذا الفهم إلى بنية تقنية واضحة ومنظّمة وقابلة للتطوير؛ بدايةً من تصميم قواعد البيانات وطبقات الواجهات البرمجية، ووصولاً إلى القرارات الصغيرة في مسار استخدام النظام. أجد نفسي أكثر في المشاريع التي تتعامل مع الخدمات الرقمية والمنصّات، حيث يكون تصميم الهيكل الخلفي وتنظيم البيانات وتجربة الاستخدام عاملًا أساسيًا في جعل المهام المعقّدة أكثر وضوحًا وسهولة للمستخدم النهائي.
-</p>
-</section>
+        <div class="actions">
+            <a class="button"
+               href="resume.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                السيرة الذاتية
+            </a>
 
-<section id="skills" class="section reveal">
-<h3>المهارات</h3>
+            <a class="button"
+               href="https://github.com/lujainabdulmohsen"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
 
-<ul class="list">
+            <a class="button"
+               href="https://www.linkedin.com/in/lujainalsultan/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
 
-<li><strong>لغات البرمجة</strong><br>
-Python · C · JavaScript · SQL
-</li>
-
-<li><strong>تطوير الأنظمة الخلفية</strong><br>
-Django · Django REST Framework · Flask · REST APIs · JWT
-</li>
-
-<li><strong>تطوير الواجهات الأمامية</strong><br>
-React · HTML · CSS · JavaScript
-</li>
-
-<li><strong>قواعد البيانات ونمذجة البيانات</strong><br>
-PostgreSQL · SQLite · MongoDB · SQLAlchemy
-</li>
-
-<li><strong>تكامل الذكاء الاصطناعي</strong><br>
-Model Context Protocol (MCP) · Ollama · AI Agents
-</li>
-
-<li><strong>هندسة البرمجيات</strong><br>
-OOP · Data Structures · Algorithms · Git · GitHub · Debugging
-</li>
-
-</ul>
-</section>
-
-<section id="projects" class="section reveal">
-<h3>المشاريع</h3>
-
-<div class="cards">
-
-<div class="card">
-
-<p class="tech-tags">
-<span>منصّة كاملة</span>
-<span>خدمات رقمية</span>
-<span>تجربة إرشادية</span>
-</p>
-
-<h4>يسر – مساعد للخدمات الحكومية</h4>
-
-<p>
-منصّة رقمية تجمع عدّة خدمات حكومية في واجهة واحدة موجهة، مع تدفّق بيانات منظّم ومسارات استخدام مبسّطة، بحيث يتعامل المستخدم مع الخدمات المعقّدة بطريقة أوضح وأكثر سلاسة.
-</p>
-
-<p class="tech">منصّة متكاملة · واجهات برمجية · تنظيم بيانات · مصادقة</p>
-
-<a href="https://github.com/lujainabdulmohsen" target="_blank" class="link">
-المستودع الرئيسي على جيت هب
-</a>
-
-<div class="card-links">
-<a href="https://github.com/lujainabdulmohsen/frontend-capstone" target="_blank" class="link">الواجهة الأمامية</a>
-<a href="https://github.com/lujainabdulmohsen/backend-capstone" target="_blank" class="link">الخلفية البرمجية</a>
-</div>
-
-<ul class="takeaways">
-<li>تصميم واجهات برمجية واضحة ومنظمة.</li>
-<li>تبسيط عمليات الاستخدام المعقّدة للمستخدم.</li>
-<li>تركيز على نمذجة البيانات وبناء هيكل منصّات.</li>
-</ul>
-
-</div>
-
-<div class="card">
-
-<p class="tech-tags">
-<span>منطق خلفي</span>
-<span>تطبيق تدريبي</span>
-<span>محاكاة عمليات</span>
-</p>
-
-<h4>نظام بنكي تدريبي – سطر الأوامر</h4>
-
-<p>
-مشروع تدريبي يركّز على بناء منطق الحسابات والعمليات البنكية، مع تطبيق قواعد التحقق والعمليات الأساسية، بهدف ممارسة المبادئ البرمجية والتنظيم الهيكلي للمنطق التطبيقي.
-</p>
-
-<p class="tech">منطق برمجي · تنظيم بيانات · محاكاة عمليات</p>
-<a href="https://github.com/lujainabdulmohsen/python-bank-project" target="_blank" class="link">عرض المستودع</a>
-
-<ul class="takeaways">
-<li>تطبيق قواعد التحقّق البنكي.</li>
-<li>تنظيم الشيفرة وتقسيم المنطق.</li>
-<li>تمثيل البيانات بصورة قابلة للتتبّع.</li>
-</ul>
-
-</div>
-
-<div class="card">
-
-<p class="tech-tags">
-<span>تطبيق ملاحظات</span>
-<span>CRUD</span>
-<span>بنية كاملة</span>
-</p>
-
-<h4>تطبيق الملاحظات</h4>
-
-<p>
-تطبيق يركّز على إدارة الملاحظات مع فصل واضح بين منطق الواجهة والمنظومة الخلفية، وتنظيم تدفّق البيانات بطريقة متوقعة وبسيطة للمستخدم.
-</p>
-
-<p class="tech">تطبيق كامل · إدارة بيانات · واجهات برمجية</p>
-<a href="https://github.com/lujainabdulmohsen/notes-app.git" target="_blank" class="link">مستودع المشروع</a>
-
-<ul class="takeaways">
-<li>تطبيق عمليات CRUD بشكل منظم.</li>
-<li>فصل الواجهة عن منطق الخلفية.</li>
-<li>تدفّق بيانات واضح وبسيط.</li>
-</ul>
-
-</div>
-
-</div>
-</section>
-
-<section id="contact" class="section reveal">
-<h3>التواصل</h3>
-
-<p>البريد الإلكتروني:
-<a href="mailto:lujainabdulmohsen@hotmail.com">
-lujainabdulmohsen@hotmail.com
-</a></p>
-
-<p>رقم الجوال:
-<a href="tel:0532146333">0532146333</a></p>
-
-<p>الموقع: الرياض، المملكة العربية السعودية</p>
-
-</section>
-
-</main>
-
-<button id="scrollTop">↑</button>
-
-<footer class="footer">
-<p>© <span id="year"></span> لجين السلطان</p>
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+            <a class="button"
+               href="mailto:lujainabdulmohsen@hotmail.com">
+                البريد الإلكتروني
+            </a>
+        </div>
+    </section>
+</main><footer>© <span id="year">2026</span> لجين السلطان</footer>
+</body></html>

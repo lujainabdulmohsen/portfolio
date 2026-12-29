@@ -1,83 +1,99 @@
-document.addEventListener("DOMContentLoaded", function () {
-  var htmlEl = document.documentElement;
-  var isArabic = htmlEl.lang === "ar";
-
-  var savedTheme = localStorage.getItem("theme");
-  if (savedTheme === "dark") {
-    document.body.classList.add("dark");
+(() => {
+  const control = document.getElementById('themeToggle');
+  if (control) {
+    try { control.checked = localStorage.getItem('theme') === 'dark'; } catch (_) {}
+    control.addEventListener('change', () => {
+      try { localStorage.setItem('theme', control.checked ? 'dark' : 'light'); } catch (_) {}
+    });
   }
+  const year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+})();
+\n
+/* Active navigation and theme transitions */
 
-  var themeToggle = document.getElementById("themeToggle");
+(() => {
+    function initializeEffects() {
+        const links = Array.from(
+            document.querySelectorAll('nav a[href^="#"]')
+        );
 
-  function updateThemeToggleLabel() {
-    if (!themeToggle) return;
+        const sections = links.map(link => ({
+            link,
+            section: document.getElementById(
+                link.getAttribute("href").slice(1)
+            )
+        })).filter(item => item.section);
 
-    var labelWhenDark = isArabic ? "وضع فاتح" : "Light";
-    var labelWhenLight = isArabic ? "وضع داكن" : "Dark";
+        const header = document.querySelector(".top");
 
-    if (document.body.classList.contains("dark")) {
-      themeToggle.textContent = labelWhenDark;
+        let scheduled = false;
+
+        function updateNavigation() {
+            const offset = header
+                ? header.getBoundingClientRect().bottom + 20
+                : 100;
+
+            let active = null;
+
+            for (const item of sections) {
+                if (item.section.getBoundingClientRect().top <= offset) {
+                    active = item.link;
+                }
+            }
+
+            const height = document.documentElement.scrollHeight;
+
+            if (
+                height > window.innerHeight &&
+                window.scrollY + window.innerHeight >= height - 5
+            ) {
+                active = sections.at(-1)?.link;
+            }
+
+            for (const { link } of sections) {
+                if (link === active) {
+                    link.setAttribute("aria-current", "location");
+                } else {
+                    link.removeAttribute("aria-current");
+                }
+            }
+
+            scheduled = false;
+        }
+
+        function scheduleUpdate() {
+            if (!scheduled) {
+                scheduled = true;
+                requestAnimationFrame(updateNavigation);
+            }
+        }
+
+        window.addEventListener(
+            "scroll",
+            scheduleUpdate,
+            { passive: true }
+        );
+
+        window.addEventListener("resize", scheduleUpdate);
+
+        updateNavigation();
+
+        requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+                document.documentElement.classList.add("effects-ready");
+            });
+        });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener(
+            "DOMContentLoaded",
+            initializeEffects
+        );
     } else {
-      themeToggle.textContent = labelWhenLight;
+        initializeEffects();
     }
-  }
+})();
 
-  updateThemeToggleLabel();
-
-  if (themeToggle) {
-    themeToggle.addEventListener("click", function () {
-      document.body.classList.toggle("dark");
-      var mode = document.body.classList.contains("dark") ? "dark" : "light";
-      localStorage.setItem("theme", mode);
-      updateThemeToggleLabel();
-    });
-  }
-
-  var yearSpan = document.getElementById("year");
-  if (yearSpan) {
-    yearSpan.textContent = new Date().getFullYear();
-  }
-
-  var heroTag = document.querySelector(".hero-tag");
-  if (heroTag) {
-    var text = heroTag.textContent.trim();
-    heroTag.textContent = "";
-    var i = 0;
-    function type() {
-      if (i <= text.length) {
-        heroTag.textContent = text.slice(0, i);
-        i += 1;
-        setTimeout(type, 120);
-      }
-    }
-    type();
-  }
-
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-
-  document.querySelectorAll(".reveal").forEach(function (el) {
-    observer.observe(el);
-  });
-
-  var scrollBtn = document.getElementById("scrollTop");
-  if (scrollBtn) {
-    window.addEventListener("scroll", function () {
-      if (window.scrollY > 260) {
-        scrollBtn.classList.add("show");
-      } else {
-        scrollBtn.classList.remove("show");
-      }
-    });
-
-    scrollBtn.addEventListener("click", function () {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-  }
-});
+/* End active navigation and theme transitions */

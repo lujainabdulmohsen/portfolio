@@ -1,197 +1,143 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<title>Lujain Alsultan | Portfolio</title>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="styles.css" rel="stylesheet">
+<meta name="description" content="Lujain Alsultan — software developer focused on backend, full-stack and AI integration.">
+<meta name="theme-color" content="#172c4b">
+<title>Lujain Alsultan | Software Developer</title>
+<link rel="stylesheet" href="styles.css?v=7">
+<script src="script.js?v=3" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="nav-inner">
 
-<header class="top">
+<nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><label class="theme-switch"><input type="checkbox" id="themeToggle" aria-label="Dark mode"><span class="theme-light" aria-hidden="true">Dark</span><span class="theme-dark" aria-hidden="true">Light</span></label><a href="index-ar.html" lang="ar">العربية</a></div>
+</div></header>
+<main id="main" class="page">
+<section class="hero">
+            <h1>Lujain Alsultan</h1>
+            <p class="role">Software Developer</p>
+            <p class="location">Riyadh, Saudi Arabia</p>
+        </section>
+<section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="prose">
+            <p>Full-stack software developer with hands-on experience in frontend and backend development, database design, and AI integration. Focused on building reliable and maintainable software solutions that address real user needs.</p>
+        </div>
+    </section>
+<section id="projects" class="section"><h2>Projects</h2><div class="project-grid"><article class="project">
+    <header class="project-heading"><p class="project-meta">Team integrative project · 2026</p><h3>HBntory — Intelligent Inventory System</h3></header>
+    <div class="project-content"><div class="project-row"><h4>Overview</h4><div>An inventory system that connects branch-level stock management with an AI-powered product availability assistant.</div></div><div class="project-row">
+            <h4>My Contribution</h4>
+            <ul class="detail-list">
+                <li>
+                    Designed and implemented authentication and
+                    authorization using session-based authentication
+                    and role-based access control (RBAC).
+                </li>
+                <li>
+                    Implemented password hashing using Argon2id.
+                </li>
+                <li>
+                    Developed the AI agent and integrated a local
+                    LLM using Ollama.
+                </li>
+                <li>
+                    Implemented the Model Context Protocol (MCP)
+                    integration to enable access to product
+                    and inventory data.
+                </li>
+            </ul>
+        </div><div class="project-row"><h4>Technical stack</h4><div><ul class="tags"><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQLite</li><li>Alembic</li><li>Ollama</li><li>MCP</li></ul></div></div><div class="project-row"><h4>Key features</h4><div><ul class="detail-list"><li>Branch-based stock management and role-based access.</li><li>Product and availability queries through an AI assistant.</li><li>External product API and internal stock API integration.</li></ul></div></div><div class="project-row"><h4>Architecture & technical decisions</h4><div>Separate backoffice and AI query services communicate through an MCP server. Product information stays in its source API; branch stock is managed internally, avoiding duplicate product data.</div></div><div class="project-row"><h4>Outcome</h4><div>Local Ollama and MCP tool discovery were verified during integration work. The team presented the integrated inventory prototype.</div></div></div>
+    <div class="project-source"><h4>Source code</h4><div class="project-links"><a class="button source-button" href="https://github.com/renadfb88/HBntory" target="_blank" rel="noopener noreferrer">Team repository</a></div></div>
+    </article><article class="project">
+    <header class="project-heading"><p class="project-meta">Individual capstone · 2025</p><h3>Yusr — Government Services Assistant</h3></header>
+    <div class="project-content"><div class="project-row"><h4>Overview</h4><div>A full-stack prototype that brings simulated government-service requests, appointments and payments into one guided interface.</div></div><div class="project-row"><h4>My contribution</h4><div>Designed and developed the backend APIs, relational data models, authentication and React workflows for the individual capstone.</div></div><div class="project-row"><h4>Technical stack</h4><div><ul class="tags"><li>Python</li><li>Django REST Framework</li><li>React</li><li>PostgreSQL</li><li>JWT</li><li>Docker</li></ul></div></div><div class="project-row"><h4>Key features</h4><div><ul class="detail-list"><li>Service discovery, request submission and tracking.</li><li>Appointment management and simulated payments.</li><li>User registration, sign-in and account management.</li></ul></div></div><div class="project-row"><h4>Architecture & technical decisions</h4><div>Separated React from the Django REST API. PostgreSQL models agencies, services and user requests; JWT supports authentication across the client and backend. This is a prototype, not an official government service.</div></div><div class="project-row"><h4>Outcome</h4><div>Selected for presentation at the Himmah Forum for Digital Talent 2025 as an SDA capstone.</div></div></div>
+    <div class="project-source"><h4>Source code</h4><div class="project-links"><a class="button source-button" href="https://github.com/lujainabdulmohsen/backend-capstone" target="_blank" rel="noopener noreferrer">Backend repository</a><a class="button source-button" href="https://github.com/lujainabdulmohsen/frontend-capstone" target="_blank" rel="noopener noreferrer">Frontend repository</a></div></div>
+    </article></div></section>
+<section id="skills" class="section">
+        <h2>Technical Skills</h2>
+        <div class="skill-grid">
+            <article class="skill"><h3>Languages</h3><div class="skill-group"><h4>Programming</h4><ul class="tags"><li>Python</li><li>C</li><li>JavaScript</li></ul></div><div class="skill-group"><h4>Query Language</h4><ul class="tags"><li>SQL</li></ul></div><div class="skill-group"><h4>Shell Scripting</h4><ul class="tags"><li>Bash</li></ul></div></article><article class="skill"><h3>Frontend Development</h3><div class="skill-group"><h4>Web Technologies</h4><ul class="tags"><li>HTML</li><li>CSS</li></ul></div><div class="skill-group"><h4>Libraries</h4><ul class="tags"><li>React</li></ul></div><div class="skill-group"><h4>Build Tools</h4><ul class="tags"><li>Vite</li></ul></div></article><article class="skill"><h3>Backend Development</h3><div class="skill-group"><h4>Frameworks</h4><ul class="tags"><li>Django</li><li>Django REST Framework</li><li>Flask</li></ul></div><div class="skill-group"><h4>API Architecture &amp; Protocols</h4><ul class="tags"><li>REST</li><li>HTTP</li><li>WebSocket</li></ul></div><div class="skill-group"><h4>Async Development</h4><ul class="tags"><li>asyncio</li><li>ASGI</li></ul></div></article><article class="skill"><h3>Databases &amp; Data Persistence</h3><div class="skill-group"><h4>Database Systems</h4><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li></ul></div><div class="skill-group"><h4>ORM</h4><ul class="tags"><li>Django ORM</li><li>SQLAlchemy</li></ul></div><div class="skill-group"><h4>Database Drivers</h4><ul class="tags"><li>PyMongo</li></ul></div><div class="skill-group"><h4>Schema Migrations</h4><ul class="tags"><li>Alembic</li></ul></div></article><article class="skill"><h3>Security &amp; Authentication</h3><div class="skill-group"><h4>Authentication &amp; Tokens</h4><ul class="tags"><li>JWT</li><li>Session Authentication</li></ul></div><div class="skill-group"><h4>Authorization</h4><ul class="tags"><li>RBAC</li></ul></div><div class="skill-group"><h4>Password Hashing</h4><ul class="tags"><li>Argon2id</li></ul></div></article><article class="skill"><h3>AI Integration</h3><div class="skill-group"><h4>Protocols &amp; Tools</h4><ul class="tags"><li>MCP</li><li>Ollama</li></ul></div><div class="skill-group"><h4>Concepts</h4><ul class="tags"><li>LLM Integration</li><li>AI Agents</li></ul></div></article><article class="skill"><h3>Computer Science &amp; Software Engineering</h3><div class="skill-group"><h4>Foundations</h4><ul class="tags"><li>Data Structures</li><li>Algorithms</li><li>OOP</li></ul></div><div class="skill-group"><h4>Systems Programming</h4><ul class="tags"><li>Pointers</li><li>Memory Management</li><li>Process Management</li></ul></div><div class="skill-group"><h4>Design &amp; Architecture</h4><ul class="tags"><li>MVC</li><li>API Design</li><li>Data Modeling</li><li>Modular Architecture</li></ul></div></article><article class="skill"><h3>Development Tools &amp; Practices</h3><div class="skill-group"><h4>Tools &amp; Environment</h4><ul class="tags"><li>Git</li><li>GitHub</li><li>Linux</li><li>Docker</li><li>CLI</li></ul></div><div class="skill-group"><h4>Practices</h4><ul class="tags"><li>Agile</li><li>Debugging</li><li>Testing</li><li>Technical Documentation</li><li>Team Collaboration</li><li>Workflow Automation</li></ul></div></article><article class="skill"><h3>Data Analytics &amp; Business Intelligence</h3><div class="skill-group"><h4>Tools &amp; Skills</h4><ul class="tags"><li>Power BI</li><li>Excel</li><li>Data Analysis</li></ul></div></article>
+        </div>
+        <p class="exposure">
+            <strong>Additional exposure:</strong>
+            <span dir="ltr">Swift · Node.js · Express.js</span>
+        </p>
+    </section>
+<section id="experience" class="section">
+            <h2>Professional Experience</h2>
+            <article class="timeline-item">
+                <h3>Confidential Government</h3>
+                <p class="meta">Trainee · 2026 · Riyadh, Saudi Arabia</p>
+                <p>
+                    Contributed to systems development, decision support,
+                    business analysis, process improvement, and digital
+                    transformation initiatives, alongside data analysis
+                    and reporting.
+                </p>
+            </article>
+        </section>
+<section id="education" class="section"><h2>Education & training</h2><div class="timeline"><article class="timeline-item">
+            <h3>Tuwaiq Academy × Holberton School</h3>
 
-<nav class="nav">
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
+            <p class="meta">
+                Software Development Program · 2026 – Present
+            </p>
 
-<div class="brand">
-<h1>Lujain Alsultan</h1>
-<p>Software Developer</p>
-</div>
+            <p>
+                Comprehensive, project-based training in computer science
+                and software engineering, combining theoretical foundations
+                with practical software development and system integration.
+            </p>
 
-<div class="top-right">
-<button id="themeToggle" class="theme-toggle small-btn">Dark</button>
-<a href="index-ar.html" class="theme-toggle small-btn">Arabic</a>
-</div>
+            <h4>Core Areas of Study</h4>
 
-</header>
-
-<main class="page">
-
-<section class="hero reveal">
-<p class="hero-tag">Full-stack Software Developer</p>
-
-<p class="hero-text">
-Full-stack software developer focused on building practical, service-oriented platforms with clear backend logic, structured data flows, and simple user experiences that stay easy to use.
-</p>
-
-<div class="hero-actions">
-<a href="resume.pdf" target="_blank" class="btn">Resume</a>
-<a href="https://github.com/lujainabdulmohsen" class="btn" target="_blank">GitHub</a>
-<a href="https://www.linkedin.com/in/lujainalsultan/" class="btn" target="_blank">LinkedIn</a>
-</div>
+            <ul class="detail-list">
+                <li>Computer Science &amp; Algorithms</li>
+                <li>Systems Programming</li>
+                <li>Software Design &amp; Architecture</li>
+                <li>Full-Stack Development</li>
+                <li>Data Modeling &amp; Persistence</li>
+                <li>AI &amp; System Integration</li>
+                <li>Software Engineering Practices</li>
+            </ul>
+        </article><article class="timeline-item"><h3>Saudi Digital Academy · General Assembly</h3><p class="meta">Full-Stack Software Development · 2025</p><p>12-week, 500+ hour immersive full-stack program covering Python, Django, React, REST APIs and Agile collaboration.</p></article><article class="timeline-item"><h3>Jouf University</h3><p class="meta">B.Sc. Medical Laboratory Science · 2023</p></article></div>
 </section>
+<section id="achievements" class="section"><h2>Achievements</h2><ul class="achievement-list"><li>Highest overall score in the SDA cohort.</li><li>Champion of the Week recognition.</li><li>Yusr selected for Himmah Forum for Digital Talent 2025.</li></ul></section>
+<section id="contact" class="section contact">
+        <h2>Contact</h2>
 
-<section id="about" class="section reveal">
-<h3>About Me</h3>
-<p>
-I’m a full-stack software developer with a detail-oriented, analytical mindset. I like understanding how systems behave behind the scenes and turning that understanding into clear, reliable structures — from database design and API layers to the small decisions in user flows. I’m especially interested in digital services and platforms where good backend design and thoughtful UX can make complex tasks feel straightforward and accessible for real users.
-</p>
-</section>
+        <div class="actions">
+            <a class="button"
+               href="resume.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                Resume
+            </a>
 
-<section id="skills" class="section reveal">
-<h3>Skills</h3>
+            <a class="button"
+               href="https://github.com/lujainabdulmohsen"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
 
-<ul class="list">
+            <a class="button"
+               href="https://www.linkedin.com/in/lujainalsultan/"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
 
-<li><strong>Programming Languages</strong><br>
-Python · C · JavaScript · SQL
-</li>
-
-<li><strong>Backend Development</strong><br>
-Django · Django REST Framework · Flask · REST APIs · JWT
-</li>
-
-<li><strong>Frontend Development</strong><br>
-React · HTML · CSS · JavaScript
-</li>
-
-<li><strong>Databases & ORM</strong><br>
-PostgreSQL · SQLite · MongoDB · SQLAlchemy
-</li>
-
-<li><strong>AI Integration</strong><br>
-Model Context Protocol (MCP) · Ollama · AI Agents
-</li>
-
-<li><strong>Software Engineering</strong><br>
-OOP · Data Structures · Algorithms · Git · GitHub · Debugging
-</li>
-
-</ul>
-</section>
-
-<section id="projects" class="section reveal">
-<h3>Projects</h3>
-
-<div class="cards">
-
-<div class="card">
-
-<p class="tech-tags">
-<span>Full-stack Platform</span>
-<span>API-Driven</span>
-<span>Service-oriented UX</span>
-</p>
-
-<h4>Yusr – Unified Government Services Assistant</h4>
-
-<p>A capstone full-stack platform that centralizes multiple government services into a single guided assistant. I designed clear backend APIs, structured data flows, and simple user journeys so users can navigate complex services in a more intuitive way.</p>
-
-<p class="tech">Full-stack · React · Django REST · PostgreSQL · JWT</p>
-
-<a href="https://github.com/lujainabdulmohsen" target="_blank" class="link">
-Main GitHub Repository
-</a>
-
-<div class="card-links">
-<a href="https://github.com/lujainabdulmohsen/frontend-capstone" target="_blank" class="link">Frontend (React)</a>
-<a href="https://github.com/lujainabdulmohsen/backend-capstone" target="_blank" class="link">Backend (Django REST)</a>
-</div>
-
-<ul class="takeaways">
-<li>Structured backend APIs and clear request/response flows</li>
-<li>Designed guided service flows to simplify complex user actions</li>
-<li>Focused on data modeling and platform-style architecture</li>
-</ul>
-
-</div>
-
-<div class="card">
-
-<p class="tech-tags">
-<span>Backend Logic</span>
-<span>OOP Practice</span>
-<span>Data Handling</span>
-</p>
-
-<h4>Banking System – Python CLI</h4>
-
-<p>A console-based banking system where I implemented core account, transaction, and validation logic. The project focuses on practicing clean Python, OOP design, and data persistence using CSV to simulate real banking workflows.</p>
-
-<p class="tech">Python · OOP · CSV</p>
-<a href="https://github.com/lujainabdulmohsen/python-bank-project" target="_blank" class="link">View on GitHub</a>
-
-<ul class="takeaways">
-<li>Implemented account & transaction validation rules</li>
-<li>Practiced clean OOP structure and modular logic</li>
-<li>Simulated real-world workflows using CSV persistence</li>
-</ul>
-
-</div>
-
-<div class="card">
-
-<p class="tech-tags">
-<span>CRUD App</span>
-<span>Full-stack Practice</span>
-<span>REST APIs</span>
-</p>
-
-<h4>Notes App</h4>
-
-<p>A notes application built to practice full-stack CRUD flows. I used React for the interface and Django REST APIs for the backend to handle creating, updating, and organizing notes in a structured and predictable way.</p>
-
-<p class="tech">React · Django · REST APIs</p>
-<a href="https://github.com/lujainabdulmohsen/notes-app.git" target="_blank" class="link">GitHub Repository</a>
-
-<ul class="takeaways">
-<li>Practiced CRUD operations with clear data structure</li>
-<li>Separated frontend state from backend API logic</li>
-<li>Focused on predictable and simple user flows</li>
-</ul>
-
-</div>
-
-</div>
-</section>
-
-<section id="contact" class="section reveal">
-<h3>Contact</h3>
-
-<p>Email:
-<a href="mailto:lujainabdulmohsen@hotmail.com">
-lujainabdulmohsen@hotmail.com
-</a></p>
-
-<p>Phone:
-<a href="tel:0532146333">0532146333</a></p>
-
-<p>Location: Riyadh, Saudi Arabia</p>
-
-</section>
-
-</main>
-
-<button id="scrollTop">↑</button>
-
-<footer class="footer">
-<p>© <span id="year"></span> Lujain Alsultan</p>
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+            <a class="button"
+               href="mailto:lujainabdulmohsen@hotmail.com">
+                Email
+            </a>
+        </div>
+    </section>
+</main><footer>© <span id="year">2026</span> Lujain Alsultan</footer>
+</body></html>
