@@ -561,7 +561,8 @@ html:has(#themeToggle:checked) .hero {
     }
 }
 
-\n
+
+
 /* Professional micro-interactions */
 
 html.effects-ready body,
@@ -632,3 +633,40 @@ nav a[aria-current="location"]::after {
 }
 
 /* End professional micro-interactions */
+
+
+/* Refined hero appearance */
+.hero {
+    background: linear-gradient(135deg, #E5ECF5, #F0F4F9);
+    border: 1px solid #DCE5EF;
+    border-radius: 24px;
+}
+
+.hero h1 {
+    color: #14243B;
+}
+
+.hero .role {
+    color: #345579;
+}
+
+.hero .location {
+    color: #536478;
+}
+
+html:has(#themeToggle:checked) .hero {
+    background: linear-gradient(135deg, #1B2B40, #25374E);
+    border-color: #304057;
+}
+
+html:has(#themeToggle:checked) .hero h1 {
+    color: #F0F4FA;
+}
+
+html:has(#themeToggle:checked) .hero .role {
+    color: #DFE8F5;
+}
+
+html:has(#themeToggle:checked) .hero .location {
+    color: #BBCBDD;
+}
